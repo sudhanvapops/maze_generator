@@ -16,8 +16,6 @@ const sketch = (p: p5) => {
     let startCell: Cell
     let cellAction = new MazeEngine(nCell, grid, p)
 
-    let start: [number, number] = [p.floor(p.random(0, nCell)), p.floor(p.random(0, nCell))]
-
     let stack: Cell[] = []
 
 
@@ -82,7 +80,7 @@ const sketch = (p: p5) => {
         restartBtn?.addEventListener("click", () => {
             initMaze()
         })
-        
+
         // In grid system access Y and then X
         // But i did opposite every where X , Y
         // startCell = grid[start[0]][start[1]]
